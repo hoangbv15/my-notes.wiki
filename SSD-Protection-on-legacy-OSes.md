@@ -1,4 +1,4 @@
-[Back to main page](README.md)
+[Back to main page](Home)
 
 # Protect your SSD when running legacy OSes
 ## Windows XP and Vista
